@@ -1,0 +1,25 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:ns="http://schemas.appliedsystems.com/epic/sdk/2009/07/" xmlns:ns1="http://webservices.appliedsystems.com/epic/sdk/2018/01/" xmlns:_get="http://schemas.appliedsystems.com/epic/sdk/2013/11/_get/">
+   <soapenv:Header>
+      <ns:MessageHeader>
+         <ns:AuthenticationKey></ns:AuthenticationKey>
+         <ns:DatabaseName></ns:DatabaseName>
+         <ns:Culture></ns:Culture>
+         <ns:IntegrationKey></ns:IntegrationKey>
+         <ns:UserCode></ns:UserCode>
+      </ns:MessageHeader>
+   </soapenv:Header>
+   <soapenv:Body>
+      <ns1:Get_MarketedPolicy>
+         <ns1:MarketedPolicyFilterObject>
+            <_get:CategoryCode></_get:CategoryCode>
+            <_get:ClientID></_get:ClientID>
+            <_get:LastSubmittedDateBegins></_get:LastSubmittedDateBegins>
+            <_get:LastSubmittedDateEnds></_get:LastSubmittedDateEnds>
+            <_get:MarketedPolicyID></_get:MarketedPolicyID>
+            <_get:OptionCode></_get:OptionCode>
+            <_get:SearchType></_get:SearchType>
+         </ns1:MarketedPolicyFilterObject>
+         <ns1:PageNumber></ns1:PageNumber>
+      </ns1:Get_MarketedPolicy>
+   </soapenv:Body>
+</soapenv:Envelope>

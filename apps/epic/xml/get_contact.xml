@@ -1,0 +1,37 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:ns="http://schemas.appliedsystems.com/epic/sdk/2009/07/" xmlns:ns1="http://webservices.appliedsystems.com/epic/sdk/2017/02/" xmlns:_get="http://schemas.appliedsystems.com/epic/sdk/2009/07/_get/">
+   <soapenv:Header>
+      <ns:MessageHeader>
+         <ns:AuthenticationKey></ns:AuthenticationKey>
+         <ns:DatabaseName></ns:DatabaseName>
+         <ns:Culture></ns:Culture>
+         <ns:IntegrationKey></ns:IntegrationKey>
+         <ns:UserCode></ns:UserCode>
+      </ns:MessageHeader>
+   </soapenv:Header>
+   <soapenv:Body>
+      <ns1:Get_Contact>
+         <ns1:ContactFilterObject>
+            <_get:AccountID></_get:AccountID>
+            <_get:AccountTypeCode></_get:AccountTypeCode>
+            <_get:ContactID></_get:ContactID>
+            <_get:DateOfBirthBegins></_get:DateOfBirthBegins>
+            <_get:DateOfBirthEnds></_get:DateOfBirthEnds>
+            <_get:Category></_get:Category>
+            <_get:City></_get:City>
+            <_get:CityComparisonType></_get:CityComparisonType>
+            <_get:Classification></_get:Classification>
+            <_get:ClassificationComparisonType></_get:ClassificationComparisonType>
+            <_get:Description></_get:Description>
+            <_get:DescriptionComparisonType></_get:DescriptionComparisonType>
+            <_get:EmailAddress></_get:EmailAddress>
+            <_get:EmailAddressComparisontype></_get:EmailAddressComparisontype>
+            <_get:Name></_get:Name>
+            <_get:NameComparisonType></_get:NameComparisonType>
+            <_get:Phone></_get:Phone>
+            <_get:PhoneComparisonType></_get:PhoneComparisonType>
+            <_get:State></_get:State>
+         </ns1:ContactFilterObject>
+         <ns1:PageNumber></ns1:PageNumber>
+      </ns1:Get_Contact>
+   </soapenv:Body>
+</soapenv:Envelope>

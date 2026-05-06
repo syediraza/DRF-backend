@@ -1,0 +1,23 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:ns="http://schemas.appliedsystems.com/epic/sdk/2009/07/"
+                  xmlns:ns1="http://webservices.appliedsystems.com/epic/sdk/2014/11/">
+   <soapenv:Header>
+      <ns:MessageHeader>
+         <ns:AuthenticationKey></ns:AuthenticationKey>
+         <ns:DatabaseName></ns:DatabaseName>
+         <ns:Culture></ns:Culture>
+         <ns:IntegrationKey></ns:IntegrationKey>
+         <ns:UserCode></ns:UserCode>
+      </ns:MessageHeader>
+   </soapenv:Header>
+   <soapenv:Body>
+      <ns1:Get_Company>
+         <ns1:QueryValue></ns1:QueryValue>
+         <ns1:QueryValue2></ns1:QueryValue2>
+         <ns1:SearchType></ns1:SearchType>
+         <ns1:IncludeActive></ns1:IncludeActive>
+         <ns1:IncludeInactive></ns1:IncludeInactive>
+         <ns1:PageNumber></ns1:PageNumber>
+      </ns1:Get_Company>
+   </soapenv:Body>
+</soapenv:Envelope>

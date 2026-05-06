@@ -1,0 +1,52 @@
+from django.urls import include, path
+
+from .dashboard_views import DashboardSummaryAPIView
+from .global_search_views import GlobalSearchAPIView
+
+
+urlpatterns = [
+    path("auth/", include("apps.api_core.auth_api.urls")),
+    path("dashboard/summary/", DashboardSummaryAPIView.as_view(), name="dashboard-summary"),
+    path("search/", GlobalSearchAPIView.as_view(), name="global-search"),
+    path("audit-log/", include("apps.core.api.audit_log_urls")),
+    path("user-sessions/", include("apps.core.api.user_session_urls")),
+    path("clients/", include("apps.client.api.urls")),
+    path("addresses/", include("apps.client.api.address_urls")),
+    path("account-values/", include("apps.client.api.account_value_urls")),
+    path("brokers/", include("apps.broker.api.urls")),
+    path("brokers/", include("apps.broker.api.notes_urls")),
+    path("companies/", include("apps.company.api.urls")),
+    path("companies/", include("apps.company.api.notes_urls")),
+    path("policies/", include("apps.policy.api.urls")),
+    path("activities/", include("apps.activity.api.urls")),
+    path("policy-activities/", include("apps.activity.api.policy_activity_urls")),
+    path("attachments/", include("apps.attachments.api.urls")),
+    path("contacts/", include("apps.contact.api.urls")),
+    path("marketed-policies/", include("apps.marketedpolicy.api.urls")),
+    path("users/", include("apps.core.api.urls")),
+    path("user-requests/", include("apps.onboarding.urls")),
+    path("employees/", include("apps.core.api.employee_urls")),
+    path("roles/", include("apps.core.api.role_urls")),
+    path("groups/", include("apps.core.api.group_urls")),
+    path("access-control/", include("apps.access_control.api.urls")),
+    path("affiliate-access/", include("apps.core.api.affiliate_access_urls")),
+    path("reports/", include("apps.policy.api.report_urls")),
+    path("reports/", include("apps.marketedpolicy.api.report_urls")),
+    path("reports/", include("apps.activity.api.report_urls")),
+    path("corporate-contacts/", include("apps.core.api.corporate_contact_urls")),
+    path("contact-categories/", include("apps.core.api.contact_category_urls")),
+    path("contact-types/", include("apps.core.api.contact_type_urls")),
+    path("affiliate-users/", include("apps.core.api.affiliate_user_urls")),
+    path("drivers/", include("apps.line.api.driver_urls")),
+    path("need-carriers/", include("apps.core.api.need_carrier_urls")),
+    path("media-library/", include("apps.core.api.media_urls")),
+    path("webinars/", include("apps.core.api.webinar_urls")),
+    path("notifications/", include("apps.company.api.notification_urls")),
+    path("products/", include("apps.core.api.product_urls")),
+    path("product-categories/", include("apps.core.api.product_category_urls")),
+    path("custom-forms/", include("apps.core.api.custom_form_urls")),
+    path("service-charges/", include("apps.core.api.service_charge_urls")),
+    path("quick-links/", include("apps.core.api.quick_link_urls")),
+    path("changelog-versions/", include("apps.core.api.changelog_urls")),
+]
+

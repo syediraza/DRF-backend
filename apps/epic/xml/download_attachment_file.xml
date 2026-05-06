@@ -1,0 +1,16 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:ns="http://schemas.appliedsystems.com/epic/sdk/2009/07/" xmlns:fil="http://webservices.appliedsystems.com/epic/sdk/2009/11/filetransfer/">
+   <soapenv:Header>
+      <ns:MessageHeader>
+         <ns:AuthenticationKey></ns:AuthenticationKey>
+         <ns:DatabaseName></ns:DatabaseName>
+         <ns:Culture></ns:Culture>
+         <ns:IntegrationKey></ns:IntegrationKey>
+         <ns:UserCode></ns:UserCode>
+      </ns:MessageHeader>
+   </soapenv:Header>
+   <soapenv:Body>
+      <fil:Download_Attachment_File>
+         <fil:AttachmentID></fil:AttachmentID>
+      </fil:Download_Attachment_File>
+   </soapenv:Body>
+</soapenv:Envelope>

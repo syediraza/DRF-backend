@@ -1,0 +1,27 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:ns="http://schemas.appliedsystems.com/epic/sdk/2009/07/" xmlns:ns1="http://webservices.appliedsystems.com/epic/sdk/2022/01/" xmlns:_ac="http://schemas.appliedsystems.com/epic/sdk/2011/01/_account/_policy/_action/" xmlns:_is="http://schemas.appliedsystems.com/epic/sdk/2011/01/_account/_policy/_action/_issuecancellation/">
+   <soapenv:Header>
+      <ns:MessageHeader>
+         <ns:AuthenticationKey></ns:AuthenticationKey>
+         <ns:DatabaseName></ns:DatabaseName>
+         <ns:Culture></ns:Culture>
+         <ns:IntegrationKey></ns:IntegrationKey>
+         <ns:UserCode></ns:UserCode>
+      </ns:MessageHeader>
+   </soapenv:Header>
+   <soapenv:Body>
+      <ns1:Action_Policy_IssueCancellation>
+         <ns1:IssueCancellationObject>
+            <_ac:ExpirationDate></_ac:ExpirationDate>
+            <_ac:IgnoreOpenActivities></_ac:IgnoreOpenActivities>
+            <_ac:Lines>
+               <_is:LineItem>
+                  <_is:LineID></_is:LineID>
+                  <_is:StatusCode></_is:StatusCode>
+               </_is:LineItem>
+            </_ac:Lines>
+            <_ac:PolicyID></_ac:PolicyID>
+            <_ac:ServiceSummaryID></_ac:ServiceSummaryID>
+         </ns1:IssueCancellationObject>
+      </ns1:Action_Policy_IssueCancellation>
+   </soapenv:Body>
+</soapenv:Envelope>

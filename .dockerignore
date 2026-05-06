@@ -1,0 +1,44 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Version control / CI
+.git/
+.github/
+.gitignore
+
+# Local secrets and environment
+.env
+.env.*
+!.env.example
+credentials/
+*.json.key
+
+# Deploy-time config (consumed by gcloud on the runner, not needed in the image)
+env.prod.yaml
+
+# Editor / OS cruft
+.idea/
+.vscode/
+.DS_Store
+*.code-workspace
+
+# Local data / build artifacts
+media/
+*.sqlite3
+*.log
+
+# Deployment-only tooling not needed at runtime
+scripts/
+cloud-sql-proxy
+start_proxy.sh

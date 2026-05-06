@@ -1,0 +1,17 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:ns="http://schemas.appliedsystems.com/epic/sdk/2009/07/" xmlns:ns1="http://webservices.appliedsystems.com/epic/sdk/2017/02/" xmlns:_ac="http://schemas.appliedsystems.com/epic/sdk/2017/02/_account/" xmlns:_sh="http://schemas.appliedsystems.com/epic/sdk/2009/07/_shared/" xmlns:_com="http://schemas.appliedsystems.com/epic/sdk/2009/07/_common/" xmlns:_con="http://schemas.appliedsystems.com/epic/sdk/2017/02/_account/_contact/" xmlns:_con1="http://schemas.appliedsystems.com/epic/sdk/2009/07/_account/_contact/" xmlns:_per="http://schemas.appliedsystems.com/epic/sdk/2009/07/_account/_contact/_personalclassifications/" xmlns:_com1="http://schemas.appliedsystems.com/epic/sdk/2017/02/_common/">
+   <soapenv:Header>
+      <ns:MessageHeader>
+         <ns:AuthenticationKey></ns:AuthenticationKey>
+         <ns:DatabaseName></ns:DatabaseName>
+         <ns:Culture></ns:Culture>
+         <ns:IntegrationKey></ns:IntegrationKey>
+         <ns:UserCode></ns:UserCode>
+      </ns:MessageHeader>
+   </soapenv:Header>
+   <soapenv:Body>
+      <ns1:Update_Contact>
+         <ns1:ContactObject>
+         </ns1:ContactObject>
+      </ns1:Update_Contact>
+   </soapenv:Body>
+</soapenv:Envelope>

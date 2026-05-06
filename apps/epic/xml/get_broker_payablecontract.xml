@@ -1,0 +1,18 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:ns="http://schemas.appliedsystems.com/epic/sdk/2009/07/" xmlns:ns1="http://webservices.appliedsystems.com/epic/sdk/2019/01/">
+   <soapenv:Header>
+      <ns:MessageHeader>
+         <ns:AuthenticationKey></ns:AuthenticationKey>
+         <ns:DatabaseName></ns:DatabaseName>
+         <ns:Culture></ns:Culture>
+         <ns:IntegrationKey></ns:IntegrationKey>
+         <ns:UserCode></ns:UserCode>
+      </ns:MessageHeader>
+   </soapenv:Header>
+   <soapenv:Body>
+      <ns1:Get_Broker_PayableContract>
+         <ns1:AccountID></ns1:AccountID>
+         <ns1:PayableContractID>-1</ns1:PayableContractID>
+         <ns1:SearchType>BrokerID</ns1:SearchType>
+      </ns1:Get_Broker_PayableContract>
+   </soapenv:Body>
+</soapenv:Envelope>
